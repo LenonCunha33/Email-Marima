@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Oferta Exclusiva VIP - Marima</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    /* Reset e estilos base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f7f7f7;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      color: #333333;
+      line-height: 1.6;
+    }
+    
+    table {
+      border-spacing: 0;
+      border-collapse: collapse;
+      width: 100%;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+    
+    /* Container principal */
+    .email-wrapper {
+      width: 100%;
+      padding: 16px;
+    }
+    
+    .email-container {
+      max-width: 600px;
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    
+    /* Cabeçalho */
+    .email-header {
+      text-align: center;
+      padding: 28px 24px;
+      background: #f2f2f2;
+      color: #ffffff;
+    }
+    
+    .email-header img {
+      max-height: 40px;
+    }
+    
+    /* Corpo do email */
+    .email-body {
+      padding: 40px 32px;
+      text-align: center;
+    }
+    
+    .vip-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      background-color: #fff8f0;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ff9f00;
+    }
+    
+    .vip-icon svg {
+      width: 40px;
+      height: 40px;
+      fill: #ff9f00;
+    }
+    
+    .email-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #000000;
+      margin: 0 0 16px;
+    }
+    
+    .email-subtitle {
+      font-size: 18px;
+      color: #ff9f00;
+      font-weight: 600;
+      margin: 0 0 24px;
+    }
+    
+    .email-message {
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0 0 28px;
+      color: #555555;
+    }
+    
+    .highlight {
+      color: #000000;
+      font-weight: 600;
+    }
+    
+    /* Caixa de desconto */
+    .discount-box {
+      background: linear-gradient(135deg, #fff8f0 0%, #ffe4c2 100%);
+      border: 2px dashed #ff9f00;
+      border-radius: 12px;
+      padding: 24px;
+      margin: 32px auto;
+      max-width: 320px;
+      text-align: center;
+    }
+    
+    .discount-label {
+      font-size: 14px;
+      color: #666666;
+      margin: 0 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .discount-code {
+      font-size: 28px;
+      font-weight: 800;
+      color: #000000;
+      letter-spacing: 2px;
+      margin: 8px 0;
+      padding: 8px 16px;
+      background-color: #ffffff;
+      border-radius: 6px;
+      display: inline-block;
+      border: 1px solid #ff9f00;
+    }
+    
+    .discount-value {
+      font-size: 18px;
+      font-weight: 600;
+      color: #ff9f00;
+      margin: 8px 0 0;
+    }
+    
+    /* Benefícios */
+    .benefits-container {
+      background-color: #f9f9f9;
+      border-radius: 12px;
+      padding: 24px;
+      margin: 32px 0;
+      text-align: left;
+    }
+    
+    .benefits-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 16px;
+      color: #000000;
+      text-align: center;
+    }
+    
+    .benefits-list {
+      list-style-type: none;
+      margin: 0;
+    }
+    
+    .benefits-list li {
+      padding: 12px 0;
+      display: flex;
+      align-items: flex-start;
+      border-bottom: 1px solid #eeeeee;
+    }
+    
+    .benefits-list li:last-child {
+      border-bottom: none;
+    }
+    
+    .benefits-list li svg {
+      width: 20px;
+      height: 20px;
+      fill: #ff9f00;
+      margin-right: 12px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    
+    /* Botão de ação */
+    .action-button {
+      display: inline-block;
+      background-color: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      margin: 24px 0 16px;
+      transition: all 0.3s ease;
+      border: 2px solid #000000;
+    }
+    
+    .action-button:hover {
+      background-color: #ff9f00;
+      color: #000000;
+      border-color: #ff9f00;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+    
+    /* Urgência */
+    .urgency-note {
+      font-size: 14px;
+      color: #ff5500;
+      font-weight: 600;
+      margin: 16px 0;
+      font-style: italic;
+    }
+    
+    /* Rodapé */
+    .email-footer {
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: #666666;
+      background-color: #f2f2f2;
+      border-top: 1px solid #eeeeee;
+    }
+    
+    .footer-links {
+      margin: 20px 0;
+      align-items: center;
+    }
+    
+    .footer-links a {
+      color: #272727;
+      margin: 0 12px;
+      text-decoration: underline;
+      transition: color 0.2s ease;
+      text-decoration: none;
+    }
+    
+    .footer-links a:hover {
+      color: #000000;
+    }
+    
+    .social-links {
+      margin: 20px 0;
+    }
+    
+    .social-links a {
+      display: inline-block;
+      margin: 0 8px;
+    }
+    
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #dddddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    
+    .social-icon:hover {
+      background-color: #000000;
+    }
+    
+    .social-icon svg {
+      width: 16px;
+      height: 16px;
+      fill: #555555;
+    }
+    
+    .social-icon:hover svg {
+      fill: #ffffff;
+    }
+    
+    .copyright {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #888888;
+    }
+    
+    /* Responsividade */
+    @media screen and (max-width: 640px) {
+      .email-wrapper {
+        padding: 12px;
+      }
+      
+      .email-body {
+        padding: 32px 24px;
+      }
+      
+      .email-title {
+        font-size: 22px;
+      }
+      
+      .email-subtitle {
+        font-size: 16px;
+      }
+      
+      .email-message {
+        font-size: 15px;
+      }
+      
+      .discount-code {
+        font-size: 24px;
+        padding: 8px 12px;
+      }
+      
+      .benefits-container {
+        padding: 20px;
+      }
+      
+      .action-button {
+        padding: 14px 28px;
+        font-size: 15px;
+      }
+    }
+    
+    @media screen and (max-width: 480px) {
+      .email-body {
+        padding: 24px 20px;
+      }
+      
+      .email-title {
+        font-size: 20px;
+      }
+      
+      .vip-icon {
+        width: 70px;
+        height: 70px;
+      }
+      
+      .vip-icon svg {
+        width: 32px;
+        height: 32px;
+      }
+      
+      .discount-box {
+        padding: 20px;
+      }
+      
+      .discount-code {
+        font-size: 20px;
+      }
+      
+      .benefits-list li {
+        font-size: 14px;
+      }
+      
+      .action-button {
+        width: 100%;
+        text-align: center;
+      }
+      
+      .footer-links a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <table class="email-container" cellpadding="0" cellspacing="0" width="100%">
+
+      <!-- Corpo do email -->
+      <tr>
+        <td class="email-body">
+          <div class="vip-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+            </svg>
+          </div>
+          
+          <h1 class="email-title">Oferta Exclusiva Para Você!</h1>
+          <p class="email-subtitle">Desconto Especial da Nossa Lista VIP</p>
+          
+          <p class="email-message">
+            Como membro do nosso programa VIP, você tem acesso prioritário a ofertas especiais.<br>
+            Use o código abaixo para aproveitar este desconto em sua próxima compra!
+          </p>
+          
+          <div class="discount-box">
+            <p class="discount-label">Use o código:</p>
+            <div class="discount-code">VIPTEM20</div>
+            <p class="discount-value">Desconto em toda a loja</p>
+          </div>
+          
+          <div class="benefits-container">
+            <h2 class="benefits-title">Por que comprar na Marima?</h2>
+            <ul class="benefits-list">
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/>
+                </svg>
+                Produtos de alta qualidade com tecidos tecnológicos
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/>
+                </svg>
+                Entregas rápidas para todo o Brasil
+              </li>
+              <li>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/>
+                </svg>
+                Trocas gratuitas em até 30 dias
+              </li>
+            </ul>
+          </div>
+          
+          <a href="https://usemarima.com" class="action-button">Aproveitar Agora</a>
+          
+          <p class="urgency-note">Oferta válida por tempo limitado!</p>
+        </td>
+      </tr>
+
+      <!-- Rodapé -->
+      <tr>
+        <td class="email-footer">
+          <div class="social-links">
+            <a href="#">
+              <div class="social-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                </svg>
+              </div>
+            </a>
+            <a href="https://www.instagram.com/use.marima.ofc/">
+              <div class="social-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          
+          <div class="footer-links">
+            <a href="https://usemarima.com/privacidade">Privacidade</a>
+            <a href="https://usemarima.com/entrega">Entrega</a>
+            <a href="https://usemarima.com/contato">Contato</a>
+          </div>
+          
+          <p class="copyright">
+            &copy; 2025 Marima Moda Fitness. Todos os direitos reservados.<br>
+            Você recebeu este e-mail porque está inscrito em nossa lista VIP.
+          </p>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
